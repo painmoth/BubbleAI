@@ -45,7 +45,7 @@ class Settings:
                 "BUBBLEAI_CORPUS_CSV_PATH", "data/round2/qa_pairs_clean_labeled.csv"
             ),
             system_prompt_path=_path_from_env(
-                "BUBBLEAI_SYSTEM_PROMPT_PATH", "prompts/mingzhao_system_v0.2.md"
+                "BUBBLEAI_SYSTEM_PROMPT_PATH", "prompts/mingzhao_system_v0.4.md"
             ),
             llm_api_key=os.getenv("BUBBLEAI_LLM_API_KEY", "").strip()
             or os.getenv("OPENAI_API_KEY", "").strip(),

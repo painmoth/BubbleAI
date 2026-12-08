@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+runtime/
+outputs/
+frontend/node_modules/
+node_modules/
+node_modules
+frontend/dist/
+frontend/*.tsbuildinfo
+

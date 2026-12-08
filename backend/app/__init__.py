@@ -1,0 +1,2 @@
+"""BubbleAI backend package."""
+
